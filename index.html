@@ -24,154 +24,206 @@
   <meta property="og:url" content="https://flambegrill.com/" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23080605'/%3E%3Cpath d='M16 4c1 5 7 7 7 14a7 7 0 0 1-14 0c0-3 2-5 3-7 1 2 2 2 3 1 1-2 1-5 1-8z' fill='%23FF5E1A'/%3E%3C/svg%3E" />
 
-  <!-- MERGED JSON-LD SCHEMA (FoodEstablishment, LocalBusiness, 3-Tier + Year-Round Events OfferCatalog & FAQPage) -->
+  <!-- MERGED JSON-LD SCHEMA (FoodEstablishment, LocalBusiness, Menu Options + Year-Round Events OfferCatalog & FAQPage) -->
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": ["FoodEstablishment", "LocalBusiness", "CateringService"],
-        "@id": "https://flambegrill.com/#business",
-        "name": "Flambé Grill",
-        "legalName": "Flambé Grill Catering LLC",
-        "slogan": "Where Fire Meets Flavor.",
-        "url": "https://flambegrill.com",
-        "telephone": "+1-786-935-0059",
-        "email": "info@flambegrill.com",
-        "priceRange": "$$$",
-        "servesCuisine": [
-          "Greek",
-          "Mediterranean",
-          "Live-Fire Charcoal Spit Roast",
-          "Steakhouse"
-        ],
-        "description": "Year-round mobile on-site Greek live-fire catering across South Florida for corporate events, birthday parties, and bachelor/bachelorette parties. Custom stainless-steel horizontal rotisseries over 100% natural lump charcoal featuring hand-stacked Greek gyro, whole heritage pig, whole spring lamb, kontosouvli, souvlaki, lamb chops, and prime tomahawk steaks.",
-        "image": "https://flambegrill.com/assets/hero-live-fire.jpg",
-        "sameAs": [
-          "https://www.instagram.com/flambegrill/",
-          "https://www.facebook.com/profile.php?id=61554979903834"
-        ],
-        "areaServed": [
-          { "@type": "City", "name": "Miami" },
-          { "@type": "City", "name": "Miami Beach" },
-          { "@type": "City", "name": "Coral Gables" },
-          { "@type": "City", "name": "Aventura" },
-          { "@type": "City", "name": "Hallandale Beach" },
-          { "@type": "City", "name": "Hollywood" },
-          { "@type": "City", "name": "Fort Lauderdale" },
-          { "@type": "City", "name": "Pompano Beach" },
-          { "@type": "City", "name": "Parkland" },
-          { "@type": "City", "name": "Boca Raton" },
-          { "@type": "City", "name": "Delray Beach" },
-          { "@type": "City", "name": "Boynton Beach" },
-          { "@type": "City", "name": "West Palm Beach" },
-          { "@type": "City", "name": "Palm Beach" },
-          { "@type": "City", "name": "Palm Beach Gardens" },
-          { "@type": "City", "name": "Jupiter" }
-        ],
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "Flambé Grill Live-Fire Catering Packages & Year-Round Event Services",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Tier 1: The Fire (Live Gyro & Chef Station)",
-                "description": "Dedicated Flambé Grill chef to cook and carve horizontal spit gyro live on-site over 100% natural lump charcoal."
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Tier 2: Fire + Chef (Live-Fire Roasting & Carving Service)",
-                "description": "Custom stainless-steel horizontal rotisserie rig, 100% natural lump charcoal, 48-hour marinated meats (whole pig, spring lamb, horizontal gyro, kontosouvli, or tomahawks), and a dedicated Greek master grill chef."
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Tier 3: The Full Feast (Turnkey Greek Live-Fire Catering)",
-                "description": "Complete live-fire centerpiece roast, horizontal gyro and souvlaki station, traditional Greek sides (Horiatiki salad, psilokomeni, lemon-oregano potatoes, spanakopita, moussaka, house tzatziki, warm pita, loukoumades), chef service, and full cleanup."
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Corporate Event Live-Fire Catering Miami & South Florida",
-                "description": "Year-round on-site natural lump charcoal grill and horizontal rotisserie catering for company lunches, executive retreats, client appreciation events, and corporate parties across Miami-Dade, Broward, and Palm Beach."
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Bachelor & Bachelorette Party Private Grill Master Miami & Fort Lauderdale",
-                "description": "Private villa, Airbnb, mansion, and yacht dock live-fire catering featuring custom horizontal gyro spits, prime tomahawk steaks, souvlaki, and whole charcoal roasts."
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Private Birthday Party Live-Fire Grill Catering South Florida",
-                "description": "Turnkey backyard and private venue mobile charcoal rotisserie catering for milestone birthday celebrations."
-              }
-            }
-          ]
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "FoodEstablishment",
+        "LocalBusiness",
+        "CateringService"
+      ],
+      "@id": "https://flambegrill.com/#business",
+      "name": "Flambé Grill",
+      "legalName": "Flambé Grill Catering LLC",
+      "slogan": "Where Fire Meets Flavor.",
+      "url": "https://flambegrill.com",
+      "telephone": "+1-786-935-0059",
+      "email": "info@flambegrill.com",
+      "priceRange": "$$$",
+      "servesCuisine": [
+        "Greek",
+        "Mediterranean",
+        "Live-Fire Charcoal Spit Roast",
+        "Steakhouse"
+      ],
+      "description": "Year-round mobile on-site Greek live-fire catering across South Florida for corporate events, birthday parties, and bachelor/bachelorette parties. Custom stainless-steel horizontal rotisseries over 100% natural lump charcoal featuring hand-stacked Greek gyro, whole heritage pig, whole spring lamb, kontosouvli, souvlaki, lamb chops, and prime tomahawk steaks.",
+      "image": "https://flambegrill.com/assets/hero-live-fire.jpg",
+      "sameAs": [
+        "https://www.instagram.com/flambegrill/",
+        "https://www.facebook.com/profile.php?id=61554979903834"
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Miami"
+        },
+        {
+          "@type": "City",
+          "name": "Miami Beach"
+        },
+        {
+          "@type": "City",
+          "name": "Coral Gables"
+        },
+        {
+          "@type": "City",
+          "name": "Aventura"
+        },
+        {
+          "@type": "City",
+          "name": "Hallandale Beach"
+        },
+        {
+          "@type": "City",
+          "name": "Hollywood"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Lauderdale"
+        },
+        {
+          "@type": "City",
+          "name": "Pompano Beach"
+        },
+        {
+          "@type": "City",
+          "name": "Parkland"
+        },
+        {
+          "@type": "City",
+          "name": "Boca Raton"
+        },
+        {
+          "@type": "City",
+          "name": "Delray Beach"
+        },
+        {
+          "@type": "City",
+          "name": "Boynton Beach"
+        },
+        {
+          "@type": "City",
+          "name": "West Palm Beach"
+        },
+        {
+          "@type": "City",
+          "name": "Palm Beach"
+        },
+        {
+          "@type": "City",
+          "name": "Palm Beach Gardens"
+        },
+        {
+          "@type": "City",
+          "name": "Jupiter"
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://flambegrill.com/#faq",
-        "mainEntity": [
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Flambé Grill Live-Fire Catering Packages & Year-Round Event Services",
+        "itemListElement": [
           {
-            "@type": "Question",
-            "name": "How is Flambé Grill different from other Greek caterers in South Florida?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Unlike restaurant caterers that drop off lukewarm aluminum steam trays or shave processed meat off vertical gas cones, Flambé Grill cooks and carves everything live on-site over 100% natural lump charcoal using custom stainless-steel horizontal rotisserie spits—with zero gas burners and zero wood smoke."
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Gyro Station",
+              "description": "Pork, chicken or lamb gyro, or a mix of all 3, carved live with pita, tomatoes, onions and tzatziki."
             }
           },
           {
-            "@type": "Question",
-            "name": "Do you cater corporate events, birthday parties, and bachelor or bachelorette parties year-round?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. We provide year-round on-site live-fire catering across Miami, Fort Lauderdale, Boca Raton, and West Palm Beach for corporate lunches and executive events, milestone backyard birthday parties, and bachelor or bachelorette weekend rental villas and Airbnbs."
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Whole Animal",
+              "description": "Whole pig or whole lamb, slow-roasted and carved live."
             }
           },
           {
-            "@type": "Question",
-            "name": "What happens if it rains during our outdoor party in South Florida?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "We come prepared for South Florida weather with heavy-duty commercial fire-rated canopies that shield our horizontal charcoal spits and carving station, ensuring your roast stays glass-crisp and on schedule rain or shine."
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "From the Grill",
+              "description": "Tomahawk steaks, chicken, pork or lamb souvlakia, or lamb chops."
             }
           },
           {
-            "@type": "Question",
-            "name": "Are you licensed and insured for gated HOA communities, country clubs, and luxury venues?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Flambé Grill Catering LLC is fully licensed and insured in Florida, holds Certified Food Protection Manager credentials, and provides custom Certificates of Insurance (COI) for HOAs, private estates, yacht marinas, and corporate venues within 24 hours."
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Big Event Feast",
+              "description": "Whole pig or lamb plus the gyro station or a choice from the grill."
             }
           },
           {
-            "@type": "Question",
-            "name": "How much outdoor space do you need, and will the charcoal stain our driveway or patio?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Our enclosed stainless-steel rotisserie rigs require approximately a 10x10-foot outdoor area. All embers are elevated inside heavy-gauge steel fireboxes over protective floor mats, leaving zero ash, grease, or trace on pavers, driveways, or pool decks."
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Corporate Event Live-Fire Catering Miami & South Florida",
+              "description": "Year-round on-site natural lump charcoal grill and horizontal rotisserie catering for company lunches, executive retreats, client appreciation events, and corporate parties across Miami-Dade, Broward, and Palm Beach."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Bachelor & Bachelorette Party Private Grill Master Miami & Fort Lauderdale",
+              "description": "Private villa, Airbnb, mansion, and yacht dock live-fire catering featuring custom horizontal gyro spits, prime tomahawk steaks, souvlaki, and whole charcoal roasts."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Private Birthday Party Live-Fire Grill Catering South Florida",
+              "description": "Turnkey backyard and private venue mobile charcoal rotisserie catering for milestone birthday celebrations."
             }
           }
         ]
       }
-    ]
-  }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://flambegrill.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why do you use horizontal rotisserie spits and 100% natural charcoal instead of vertical gyro machines or wood logs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vertical cones rely on gas burners and processed meat binders. Our hand-stacked pork, chicken, and lamb gyro, kontosouvli, and whole animals rotate horizontally over pure 100% natural lump charcoal. As the meat turns, natural juices baste the layers horizontally while clean charcoal heat creates a glass-crisp exterior without bitter wood soot or gas fumes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is your South Florida rain plan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sudden tropical showers never stop the fire. Our crew travels with commercial fire-rated canopies to cover our stainless-steel charcoal rigs and carving table so your feast stays hot, crisp, and right on schedule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you set up in gated Boca Raton, Coral Gables, or Palm Beach HOA communities without staining pavers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our custom stainless-steel rigs contain all charcoal embers elevated off the ground, and we place protective thermal mats beneath our workspace. We provide $2M liability Certificates of Insurance (COI) for HOAs, country clubs, and waterfront venues, and leave your driveway or patio spotless."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How far in advance should we reserve our date?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because whole-animal roasts and hand-stacked horizontal gyro spits require 48 hours of marination in Greek olive oil, fresh lemon, garlic, and mountain oregano—and each event requires a dedicated master grill chef—weekend availability is strictly limited. Contact us 3 to 6 weeks ahead for private parties and 2 to 6 months ahead for weddings and corporate events."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 
   <!-- Web Fonts (via CDN) -->
@@ -370,11 +422,10 @@
 
       <!-- Desktop Nav -->
       <nav class="hidden lg:flex items-center gap-8 text-xs uppercase tracking-[0.2em] text-ash font-medium">
-        <a href="#service-tiers" class="hover:text-flameGold transition-colors">Service Tiers</a>
+        <a href="#service-tiers" class="hover:text-flameGold transition-colors">Menu Options</a>
         <a href="#cinema" class="hover:text-flameGold transition-colors">The Theatre</a>
         <a href="#reels" class="hover:text-flameGold transition-colors">Viral Reels</a>
         <a href="#craft" class="hover:text-flameGold transition-colors">100% Charcoal</a>
-        <a href="#menus" class="hover:text-flameGold transition-colors">Menus</a>
         <a href="#faq" class="hover:text-flameGold transition-colors">FAQ</a>
       </nav>
 
@@ -401,12 +452,11 @@
       </button>
     </div>
     <div class="flex flex-col gap-5 font-serif text-2xl sm:text-3xl my-auto">
-      <a href="#service-tiers" onclick="toggleMobileMenu()" class="text-alabaster hover:text-flameGold transition-colors">01. Choose Your Level of Fire</a>
+      <a href="#service-tiers" onclick="toggleMobileMenu()" class="text-alabaster hover:text-flameGold transition-colors">01. Choose Your Fire</a>
       <a href="#cinema" onclick="toggleMobileMenu()" class="text-alabaster hover:text-flameGold transition-colors">02. The Live-Fire Theatre</a>
       <a href="#reels" onclick="toggleMobileMenu()" class="text-alabaster hover:text-flameGold transition-colors">03. Viral Spit Action</a>
       <a href="#craft" onclick="toggleMobileMenu()" class="text-alabaster hover:text-flameGold transition-colors">04. 100% Charcoal Discipline</a>
-      <a href="#menus" onclick="toggleMobileMenu()" class="text-alabaster hover:text-flameGold transition-colors">05. Bespoke Greek Menus</a>
-      <a href="#faq" onclick="toggleMobileMenu()" class="text-alabaster hover:text-flameGold transition-colors">06. Host & Venue FAQs</a>
+      <a href="#faq" onclick="toggleMobileMenu()" class="text-alabaster hover:text-flameGold transition-colors">05. Host & Venue FAQs</a>
       <a href="Flambe-Grill-Catering-Menu.pdf" target="_blank" rel="noopener" onclick="toggleMobileMenu()" class="inline-flex items-center gap-3 text-flameGold hover:text-white transition-colors"><i data-lucide="file-down" class="w-6 h-6"></i> Download Menu (PDF)</a>
     </div>
     <button onclick="toggleMobileMenu(); openModal();" class="w-full py-4 rounded-full bg-fire-gradient text-white font-semibold uppercase tracking-widest text-xs shadow-[0_0_30px_rgba(255,94,26,0.5)]">
@@ -541,112 +591,174 @@
   </section>
 
   <!-- ================================================================= -->
-  <!-- 3A. MERGED 3-TIER "CHOOSE YOUR LEVEL OF FIRE" SECTION             -->
+  <!-- 3A. "CHOOSE YOUR FIRE" MENU SECTION             -->
   <!-- ================================================================= -->
   <section id="service-tiers" class="tiers-section relative z-10 py-28 max-w-7xl mx-auto px-6 md:px-12 border-b border-hairline/80">
     <div class="section-header text-center max-w-3xl mx-auto mb-16 gsap-fade-up">
-      <span class="eyebrow-badge text-xs uppercase tracking-[0.25em] text-flameGold font-semibold block mb-3">Flexible Service Formats</span>
+      <span class="eyebrow-badge text-xs uppercase tracking-[0.25em] text-flameGold font-semibold block mb-3">How It Works</span>
       <h2 class="font-serif text-3xl sm:text-5xl text-alabaster drop-shadow-lg">
-        Choose Your <span class="italic text-fire-gradient">Level of Fire</span>
+        Choose Your <span class="italic text-fire-gradient">Fire</span>
       </h2>
       <p class="text-ash text-base sm:text-lg leading-relaxed mt-5">
-        From equipment rental for backyard pitmasters to turnkey private-estate banquets, every tier runs exclusively on 100% natural lump charcoal.
+        Cooked live at your party by our grill chef, over 100% natural lump charcoal. Pick one or mix them, then add your sides and sweets.
       </p>
+      <p class="text-flameGold text-base sm:text-lg font-semibold mt-4">We bring the grill and charcoal, set up, cook, carve and clean up.</p>
     </div>
 
-    <div class="tiers-grid grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
-      
-      <!-- TIER 1 -->
+    <div class="tiers-grid grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch max-w-5xl mx-auto">
+
+      <!-- OPTION 1 -->
       <div class="tier-card rounded-3xl bg-surface/75 backdrop-blur-xl border border-ember/30 hover:border-flameGold p-8 sm:p-10 flex flex-col justify-between transition-all duration-500 gsap-fade-up shadow-2xl">
         <div>
-          <div class="tier-number text-xs uppercase tracking-[0.25em] text-flameGold font-semibold mb-3">01 // THE FIRE</div>
-          <h3 class="font-serif text-2xl sm:text-3xl text-white mb-3">Live Gyro & Chef Station</h3>
+          <div class="tier-number text-xs uppercase tracking-[0.25em] text-flameGold font-semibold mb-3">OPTION 1</div>
+          <h3 class="font-serif text-2xl sm:text-3xl text-white mb-3">Gyro Station</h3>
           <p class="tier-ideal text-ash text-sm italic mb-6 pb-6 border-b border-hairline/80">
-            Ideal for casual gatherings and parties that want the authentic live-fire gyro experience.
+            Carved live off the spit.
           </p>
           <ul class="tier-features space-y-4 text-sm text-alabaster/90 mb-8">
             <li class="flex items-start gap-3">
               <i data-lucide="flame" class="w-4 h-4 text-flameGold shrink-0 mt-1"></i>
-              <span>Dedicated Flambé Grill chef to cook and carve live on-site</span>
+              <span>Pork, chicken or lamb, or a mix of all 3</span>
             </li>
             <li class="flex items-start gap-3">
               <i data-lucide="flame" class="w-4 h-4 text-flameGold shrink-0 mt-1"></i>
-              <span>Horizontal spit gyro (Pork, Chicken, or Lamb) over 100% natural lump charcoal</span>
-            </li>
-            <li class="flex items-start gap-3">
-              <i data-lucide="flame" class="w-4 h-4 text-flameGold shrink-0 mt-1"></i>
-              <span>Served hot with warm pita, tomatoes, red onion, and house-made tzatziki</span>
+              <span>Served with warm pita, tomatoes, onions and tzatziki</span>
             </li>
           </ul>
         </div>
-        <a href="#commission-calculator" onclick="selectTierAndOpenModal('Tier 1: The Fire (Live Gyro & Chef Station)')" class="btn-tier w-full py-4 rounded-full border border-ember/50 text-center text-xs uppercase tracking-[0.2em] font-semibold text-white hover:bg-fire-gradient hover:border-transparent transition-all">
-          Request Tier 1 Pricing
+        <a href="#commission-calculator" onclick="selectTierAndOpenModal('Option 1: Gyro Station')" class="btn-tier w-full py-4 rounded-full border border-ember/50 text-center text-xs uppercase tracking-[0.2em] font-semibold text-white hover:bg-fire-gradient hover:border-transparent transition-all">
+          Get My Quote
         </a>
       </div>
 
-      <!-- TIER 2 -->
+      <!-- OPTION 2 -->
       <div class="tier-card rounded-3xl bg-surface/75 backdrop-blur-xl border border-ember/30 hover:border-flameGold p-8 sm:p-10 flex flex-col justify-between transition-all duration-500 gsap-fade-up shadow-2xl">
         <div>
-          <div class="tier-number text-xs uppercase tracking-[0.25em] text-flameGold font-semibold mb-3">02 // FIRE + CHEF</div>
-          <h3 class="font-serif text-2xl sm:text-3xl text-white mb-3">Live-Fire Roasting & Carving</h3>
+          <div class="tier-number text-xs uppercase tracking-[0.25em] text-flameGold font-semibold mb-3">OPTION 2</div>
+          <h3 class="font-serif text-2xl sm:text-3xl text-white mb-3">Whole Animal</h3>
           <p class="tier-ideal text-ash text-sm italic mb-6 pb-6 border-b border-hairline/80">
-            Ideal for hosts who have sides covered and want a live-fire protein centerpiece.
+            Slow-roasted and carved in front of your guests.
           </p>
           <ul class="tier-features space-y-4 text-sm text-alabaster/90 mb-8">
             <li class="flex items-start gap-3">
               <i data-lucide="flame" class="w-4 h-4 text-flameGold shrink-0 mt-1"></i>
-              <span>Custom stainless-steel horizontal spit rig + 100% natural charcoal</span>
+              <span>Whole pig or whole lamb</span>
             </li>
             <li class="flex items-start gap-3">
               <i data-lucide="flame" class="w-4 h-4 text-flameGold shrink-0 mt-1"></i>
-              <span>48-hour marinated meats: Whole Heritage Pig, Whole Spring Lamb, Horizontal Gyro (Pork/Chicken/Lamb), Kontosouvli, Souvlaki, Paidakia, or Prime Tomahawks</span>
-            </li>
-            <li class="flex items-start gap-3">
-              <i data-lucide="flame" class="w-4 h-4 text-flameGold shrink-0 mt-1"></i>
-              <span>Dedicated Flambé Grill master chef to roast, baste, and carve live</span>
+              <span>Sized to your guest count</span>
             </li>
           </ul>
         </div>
-        <a href="#commission-calculator" onclick="selectTierAndOpenModal('Tier 2: Fire + Chef (Live-Fire Roasting & Carving)')" class="btn-tier w-full py-4 rounded-full border border-ember/50 text-center text-xs uppercase tracking-[0.2em] font-semibold text-white hover:bg-fire-gradient hover:border-transparent transition-all">
-          Request Tier 2 Pricing
+        <a href="#commission-calculator" onclick="selectTierAndOpenModal('Option 2: Whole Pig or Lamb')" class="btn-tier w-full py-4 rounded-full border border-ember/50 text-center text-xs uppercase tracking-[0.2em] font-semibold text-white hover:bg-fire-gradient hover:border-transparent transition-all">
+          Get My Quote
         </a>
       </div>
 
-      <!-- TIER 3 (FEATURED) -->
+      <!-- OPTION 3 -->
+      <div class="tier-card rounded-3xl bg-surface/75 backdrop-blur-xl border border-ember/30 hover:border-flameGold p-8 sm:p-10 flex flex-col justify-between transition-all duration-500 gsap-fade-up shadow-2xl">
+        <div>
+          <div class="tier-number text-xs uppercase tracking-[0.25em] text-flameGold font-semibold mb-3">OPTION 3</div>
+          <h3 class="font-serif text-2xl sm:text-3xl text-white mb-3">From the Grill</h3>
+          <p class="tier-ideal text-ash text-sm italic mb-6 pb-6 border-b border-hairline/80">
+            Hot off the charcoal.
+          </p>
+          <ul class="tier-features space-y-4 text-sm text-alabaster/90 mb-8">
+            <li class="flex items-start gap-3">
+              <i data-lucide="flame" class="w-4 h-4 text-flameGold shrink-0 mt-1"></i>
+              <span>Tomahawk steaks</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="flame" class="w-4 h-4 text-flameGold shrink-0 mt-1"></i>
+              <span>Souvlakia: chicken, pork or lamb</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="flame" class="w-4 h-4 text-flameGold shrink-0 mt-1"></i>
+              <span>Lamb chops</span>
+            </li>
+          </ul>
+        </div>
+        <a href="#commission-calculator" onclick="selectTierAndOpenModal('Option 3: From the Grill')" class="btn-tier w-full py-4 rounded-full border border-ember/50 text-center text-xs uppercase tracking-[0.2em] font-semibold text-white hover:bg-fire-gradient hover:border-transparent transition-all">
+          Get My Quote
+        </a>
+      </div>
+
+      <!-- OPTION 4 -->
       <div class="tier-card tier-featured relative rounded-3xl bg-surface/90 backdrop-blur-2xl border-2 border-flameGold p-8 sm:p-10 flex flex-col justify-between transition-all duration-500 gsap-fade-up shadow-[0_0_60px_rgba(255,94,26,0.3)]">
         <div class="tier-badge absolute -top-3.5 right-6 px-4 py-1 rounded-full bg-fire-gradient text-white text-[10px] uppercase tracking-[0.2em] font-bold shadow-lg">
-          Most Requested Experience
+          Best For Big Events
         </div>
         <div>
-          <div class="tier-number text-xs uppercase tracking-[0.25em] text-flameGold font-semibold mb-3">03 // THE FULL FEAST ★</div>
-          <h3 class="font-serif text-2xl sm:text-3xl text-white mb-3">Turnkey Greek Live-Fire Banquet</h3>
+          <div class="tier-number text-xs uppercase tracking-[0.25em] text-flameGold font-semibold mb-3">OPTION 4 ★</div>
+          <h3 class="font-serif text-2xl sm:text-3xl text-white mb-3">Big Event Feast</h3>
           <p class="tier-ideal text-ash text-sm italic mb-6 pb-6 border-b border-hairline/80">
-            We handle every detail from first spark to spotless cleanup so you stay with your guests.
+            Our full spread for a big crowd.
           </p>
           <ul class="tier-features space-y-4 text-sm text-alabaster/90 mb-8">
             <li class="flex items-start gap-3">
               <i data-lucide="flame" class="w-4 h-4 text-flameGold shrink-0 mt-1"></i>
-              <span>Whole Pig or Whole Lamb centerpiece + Live Horizontal Gyro & Souvlaki Station</span>
+              <span>Whole pig or whole lamb (Option 2)</span>
             </li>
             <li class="flex items-start gap-3">
               <i data-lucide="flame" class="w-4 h-4 text-flameGold shrink-0 mt-1"></i>
-              <span>Traditional Greek sides: Horiatiki Village Salad, Psilokomeni, Lemon-Oregano Potatoes, Spanakopita, Moussaka, Warm Grilled Pita & House Ladolemono / Tzatziki</span>
-            </li>
-            <li class="flex items-start gap-3">
-              <i data-lucide="flame" class="w-4 h-4 text-flameGold shrink-0 mt-1"></i>
-              <span>Optional fresh Loukoumades (Greek honey doughnuts) station</span>
-            </li>
-            <li class="flex items-start gap-3">
-              <i data-lucide="flame" class="w-4 h-4 text-flameGold shrink-0 mt-1"></i>
-              <span>Master grill chef, carving presentation, and complete post-event cleanup</span>
+              <span>PLUS Gyro Station (Option 1) or From the Grill (Option 3)</span>
             </li>
           </ul>
         </div>
-        <a href="#commission-calculator" onclick="selectTierAndOpenModal('Tier 3: The Full Feast (Turnkey Greek Live-Fire Banquet)')" class="btn-primary btn-luxury w-full py-4 rounded-full bg-fire-gradient text-center text-xs uppercase tracking-[0.2em] font-semibold text-white hover:scale-[1.03] transition-all shadow-[0_0_30px_rgba(255,94,26,0.45)]">
-          Build My Full Feast Quote
+        <a href="#commission-calculator" onclick="selectTierAndOpenModal('Option 4: Big Event Feast')" class="btn-primary btn-luxury w-full py-4 rounded-full bg-fire-gradient text-center text-xs uppercase tracking-[0.2em] font-semibold text-white hover:scale-[1.03] transition-all shadow-[0_0_30px_rgba(255,94,26,0.45)]">
+          Get My Quote
         </a>
       </div>
 
+    </div>
+
+    <div class="mt-10 max-w-5xl mx-auto rounded-3xl bg-surface/80 backdrop-blur-xl border border-ember/30 p-8 sm:p-10 gsap-fade-up shadow-2xl">
+      <h3 class="font-serif text-2xl sm:text-3xl text-white mb-6 text-center">Add to Any Option</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-sm text-alabaster/90">
+        <div>
+          <p class="text-xs uppercase tracking-[0.25em] text-flameGold font-semibold mb-3">Sides</p>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3">
+              <i data-lucide="flame" class="w-4 h-4 text-flameGold shrink-0 mt-1"></i>
+              <span>Greek village salad</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="flame" class="w-4 h-4 text-flameGold shrink-0 mt-1"></i>
+              <span>Psilokomeni salad</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="flame" class="w-4 h-4 text-flameGold shrink-0 mt-1"></i>
+              <span>Lemon oven-roasted potatoes</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="flame" class="w-4 h-4 text-flameGold shrink-0 mt-1"></i>
+              <span>Greek rice</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="flame" class="w-4 h-4 text-flameGold shrink-0 mt-1"></i>
+              <span>Spanakopita</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="flame" class="w-4 h-4 text-flameGold shrink-0 mt-1"></i>
+              <span>Homemade tzatziki</span>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <p class="text-xs uppercase tracking-[0.25em] text-flameGold font-semibold mb-3">Sweets</p>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3">
+              <i data-lucide="flame" class="w-4 h-4 text-flameGold shrink-0 mt-1"></i>
+              <span><strong>Bougatsa:</strong> warm, flaky phyllo filled with creamy custard</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="flame" class="w-4 h-4 text-flameGold shrink-0 mt-1"></i>
+              <span><strong>Loukoumades:</strong> warm Greek doughnuts with honey and walnuts, or chocolate</span>
+            </li>
+          </ul>
+        </div>
+        <p class="text-flameGold text-base sm:text-lg font-semibold text-center mt-8">Want different sides or another cut of meat? Just ask, we customize!</p>
+      </div>
     </div>
   </section>
 
@@ -943,32 +1055,6 @@
     </div>
   </section>
 
-  <!-- ================================================================= -->
-  <!-- 7. INTERACTIVE BESPOKE MENU ARCHITECTURE                          -->
-  <!-- ================================================================= -->
-  <section id="menus" class="relative z-10 py-28 border-t border-hairline/80 bg-obsidian/60 backdrop-blur-md">
-    <div class="max-w-7xl mx-auto px-6 md:px-12">
-      <div class="text-center max-w-3xl mx-auto mb-14 gsap-fade-up">
-        <span class="text-xs uppercase tracking-[0.25em] text-flameGold font-semibold block mb-3">Curated Culinary Collections</span>
-        <h2 class="font-serif text-3xl sm:text-5xl text-alabaster mb-6">
-          Bespoke Live-Fire <span class="italic text-fire-gradient">Menus</span>
-        </h2>
-        <div class="inline-flex flex-wrap justify-center gap-2 p-1.5 rounded-full border border-ember/30 bg-surface/80 backdrop-blur-xl">
-          <button onclick="switchMenuTab('spit', this)" class="menu-tab active px-6 py-2.5 rounded-full text-xs uppercase tracking-widest font-semibold bg-fire-gradient text-white transition-all">
-            Horizontal Spit & Whole Roasts
-          </button>
-          <button onclick="switchMenuTab('grill', this)" class="menu-tab px-6 py-2.5 rounded-full text-xs uppercase tracking-widest font-semibold text-ash hover:text-white transition-all">
-            Charcoal Grill & Souvlaki
-          </button>
-          <button onclick="switchMenuTab('traditional', this)" class="menu-tab px-6 py-2.5 rounded-full text-xs uppercase tracking-widest font-semibold text-ash hover:text-white transition-all">
-            Greek Classics & Sides
-          </button>
-        </div>
-      </div>
-
-      <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto"></div>
-    </div>
-  </section>
 
   <!-- ================================================================= -->
   <!-- 8. INTERACTIVE PRIVATE ESTATE ESTIMATOR & FINAL CTA               -->
@@ -979,12 +1065,12 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           
           <div class="lg:col-span-7">
-            <span class="text-xs uppercase tracking-[0.25em] text-flameGold font-semibold block mb-2">Instant Experience Configurator</span>
+            <span class="text-xs uppercase tracking-[0.25em] text-flameGold font-semibold block mb-2">Plan Your Party</span>
             <h2 class="font-serif text-3xl sm:text-4xl text-white mb-4">
-              Design Your <span class="italic text-fire-gradient">Live-Fire</span> Commission
+              Get Your <span class="italic text-fire-gradient">Live-Fire</span> Quote
             </h2>
             <p class="text-ash text-sm font-normal leading-relaxed mb-8">
-              Adjust your estimated guest count to preview our recommended stainless-steel charcoal rig configuration before requesting your custom 24-hour quote.
+              Slide to your guest count to see our suggested setup, then get your custom quote within 24 hours.
             </p>
 
             <div class="mb-8">
@@ -1016,7 +1102,7 @@
               <div>
                 <p class="text-xs uppercase tracking-widest text-flameGold font-semibold mb-1">Recommended Live-Fire Setup</p>
                 <p id="rig-recommendation" class="text-sm text-white font-normal">
-                  Dual Horizontal Rotisserie Spits + Custom Stainless Charcoal Grill Bed + 2 Live-Fire Chefs On-Site.
+                  Dual Horizontal Rotisserie Spits + Custom Stainless Charcoal Grill Bed + 1 Grill Chef On-Site.
                 </p>
               </div>
             </div>
@@ -1026,10 +1112,10 @@
             <i data-lucide="calendar-check" class="w-10 h-10 text-flameGold mx-auto mb-4"></i>
             <h3 class="font-serif text-2xl text-white mb-2">Check Weekend Availability</h3>
             <p class="text-xs text-ash font-normal leading-relaxed mb-8">
-              We commit exclusively to select private commissions per weekend across Miami-Dade, Broward, and Palm Beach Counties.
+              We take a limited number of parties each weekend across Miami-Dade, Broward, and Palm Beach Counties.
             </p>
             <button onclick="openModalWithGuests()" class="btn-luxury w-full py-4 rounded-full bg-fire-gradient text-white font-semibold text-xs uppercase tracking-[0.2em] hover:scale-105 transition-all shadow-[0_0_30px_rgba(255,94,26,0.45)]">
-              Lock In Your Proposal
+              Get My Quote
             </button>
             <p class="text-[11px] text-ash mt-4">Direct response within 24 hours</p>
           </div>
@@ -1143,8 +1229,8 @@
     <div class="relative z-10 w-full max-w-xl rounded-3xl bg-surface border border-ember/50 p-8 sm:p-10 shadow-[0_0_60px_rgba(255,94,26,0.3)] max-h-[92vh] overflow-y-auto">
       <div class="flex items-center justify-between mb-6">
         <div>
-          <span class="text-[10px] uppercase tracking-[0.25em] text-flameGold font-semibold">Private Catering Concierge</span>
-          <h3 class="font-serif text-2xl sm:text-3xl text-white mt-1">Request Your Event Proposal</h3>
+          <span class="text-[10px] uppercase tracking-[0.25em] text-flameGold font-semibold">Flambé Grill Catering</span>
+          <h3 class="font-serif text-2xl sm:text-3xl text-white mt-1">Get Your Quote</h3>
         </div>
         <button onclick="closeModal()" class="w-10 h-10 rounded-full border border-hairline flex items-center justify-center text-ash hover:text-white hover:border-ember transition-all">
           <i data-lucide="x" class="w-5 h-5"></i>
@@ -1199,27 +1285,25 @@
         </div>
 
         <div>
-          <label class="block text-[11px] uppercase tracking-wider text-ash mb-2">Service Tier / Primary Live-Fire Experience</label>
+          <label class="block text-[11px] uppercase tracking-wider text-ash mb-2">Choose Your Fire</label>
           <select id="f-experience" name="experience" onchange="syncCustomMenu()" class="w-full rounded-xl bg-obsidian border border-hairline px-4 py-3.5 text-sm text-white focus:outline-none focus:border-ember">
-            <option value="Tier 3: The Full Feast (Turnkey Greek Live-Fire Banquet)">Tier 3: The Full Feast (Turnkey Greek Live-Fire Banquet)</option>
-            <option value="Tier 2: Fire + Chef (Live-Fire Roasting & Carving)">Tier 2: Fire + Chef (Live-Fire Roasting & Carving)</option>
-            <option value="Tier 1: The Fire (Live Gyro & Chef Station)">Tier 1: The Fire (Live Gyro & Chef Station)</option>
-            <option value="Horizontal Spit Gyro & Mediterranean Feast">Horizontal Spit Gyro & Mediterranean Feast</option>
-            <option value="Whole Pig or Spring Lamb Spit Roast">Whole Pig or Spring Lamb Charcoal Spit Roast</option>
-            <option value="Prime Tomahawk, Souvlaki & Charcoal Feast">Prime Tomahawk, Souvlaki & Charcoal Feast</option>
+            <option value="Option 1: Gyro Station">1. Gyro Station</option>
+            <option value="Option 2: Whole Pig or Lamb">2. Whole Pig or Whole Lamb</option>
+            <option value="Option 3: From the Grill">3. From the Grill (Tomahawk, Souvlakia, Lamb Chops)</option>
+            <option value="Option 4: Big Event Feast">4. Big Event Feast (Option 2 + Option 1 or 3)</option>
             <option value="CUSTOM MENU REQUEST">Custom Menu: I'll tell you what I want</option>
           </select>
         </div>
 
         <div>
           <label id="notes-label" for="f-notes" class="block text-[11px] uppercase tracking-wider text-ash mb-2">Anything Else? (optional)</label>
-          <textarea id="f-notes" name="message" rows="3" placeholder="Tell us about your event, timing and anything you'd like us to know." class="w-full rounded-xl bg-obsidian border border-hairline px-4 py-3 text-sm text-white placeholder:text-ash/50 focus:outline-none focus:border-ember"></textarea>
+          <textarea id="f-notes" name="message" rows="3" placeholder="Which meats, sides or sweets would you like? Anything else we should know?" class="w-full rounded-xl bg-obsidian border border-hairline px-4 py-3 text-sm text-white placeholder:text-ash/50 focus:outline-none focus:border-ember"></textarea>
         </div>
 
         <input type="hidden" name="_subject" value="New booking request from Flambé Grill website" />
         <p id="form-error" class="hidden text-sm text-red-300"></p>
         <button id="submit-btn" type="submit" class="btn-luxury w-full py-4 rounded-xl bg-fire-gradient text-white font-semibold text-xs uppercase tracking-[0.2em] transition-all shadow-[0_0_30px_rgba(255,94,26,0.45)]">
-          Submit Private Inquiry
+          Send My Request
         </button>
       </form>
 
@@ -1227,9 +1311,9 @@
         <div class="w-16 h-16 rounded-full bg-ember/20 border border-ember flex items-center justify-center text-flameGold mx-auto mb-6">
           <i data-lucide="check" class="w-8 h-8"></i>
         </div>
-        <h4 class="font-serif text-3xl text-white mb-3">Inquiry Received</h4>
+        <h4 class="font-serif text-3xl text-white mb-3">Request Received</h4>
         <p class="text-ash text-sm font-normal max-w-md mx-auto mb-8">
-          Thank you. We are reviewing your date and guest count and will reach out personally with your tailored live-fire menu proposal.
+          Thank you. We are reviewing your date and guest count and will reach out personally with your custom quote.
         </p>
         <button onclick="closeModal()" class="px-8 py-3 rounded-full border border-ember text-xs uppercase tracking-widest text-white">
           Return to Experience
@@ -1294,52 +1378,11 @@
       document.getElementById('bento-img-4').src = FLAMBE_MEDIA.bentoGreekFeastImg;
     }
 
-    const MENU_DATA = {
-      spit: [
-        { title: "Horizontal Rotisserie Gyro (Pork, Chicken or Lamb)", tag: "Signature Horizontal Spit", desc: "Hand-stacked daily on horizontal stainless spits and slow-turned over 100% natural charcoal. Served with warm pita, house tzatziki, tomatoes, and red onion." },
-        { title: "Whole Heritage Pig Spit Roast", tag: "5-Hour Charcoal Roast", desc: "Whole suckling or heritage pig seasoned with sea salt, oregano, and citrus, rotated over glowing lump charcoal until the skin is glass-crisp." },
-        { title: "Whole Spring Lamb on the Spit", tag: "Greek Easter Tradition", desc: "Whole spring lamb basted with lemon, olive oil, garlic, and mountain oregano over natural charcoal embers, carved live on-site." },
-        { title: "Kontosouvli (Marinated Spit-Roasted Pork)", tag: "Artisanal Rotisserie", desc: "Large cuts of heritage pork shoulder marinated for 24 hours in Mediterranean herbs and slow-roasted on horizontal skewers." }
-      ],
-      grill: [
-        { title: "Prime Tomahawk & Ribeye Steak Theatre", tag: "High-Heat Charcoal Sear", desc: "Thick-cut prime bone-in tomahawks seared directly over radiant natural charcoal beds and finished with herb-infused olive oil and sea salt." },
-        { title: "Traditional Greek Souvlaki Skewers", tag: "Hand-Skewered Daily", desc: "Tender pork, chicken, or lamb skewers grilled to order over live charcoal embers with lemon-oregano basting." },
-        { title: "Charcoal-Grilled Loukaniko & Lamb Chops", tag: "Mezze From The Fire", desc: "Orange-zest Greek country sausage and lollipop lamb chops seared crisp over natural lump charcoal." },
-        { title: "Mediterranean Grilled Octopus & Prawns", tag: "Coastal Live-Fire", desc: "Charcoal-blistered octopus and colossal prawns dressed in extra-virgin Greek olive oil, capers, and fresh lemon." }
-      ],
-      traditional: [
-        { title: "Traditional Moussaka & Pastitsio", tag: "Baked House Classics", desc: "Layered eggplant, spiced beef ragù, and velvety béchamel alongside classic baked Greek pasta pastitsio." },
-        { title: "Handmade Spanakopita & Tiropita", tag: "Crisp Phyllo Pastries", desc: "Flaky, golden phyllo layered with wild greens, spinach, fresh dill, and imported Greek barrel-aged feta." },
-        { title: "Lemon-Oregano Roasted Potatoes & Gemista", tag: "Authentic Accompaniments", desc: "Slow-roasted Greek lemon potatoes alongside tomatoes and bell peppers stuffed with herb-scented rice." },
-        { title: "House-Made Tzatziki & Horiatiki Village Salad", tag: "Fresh Preparation", desc: "Thick strained Greek yogurt with cucumber, garlic, and dill, paired with vine-ripened tomatoes, Kalamata olives, and feta blocks." }
-      ]
-    };
-
-    function switchMenuTab(category, btnEl) {
-      document.querySelectorAll('.menu-tab').forEach(b => {
-        b.classList.remove('bg-fire-gradient', 'text-white');
-        b.classList.add('text-ash');
-      });
-      if (btnEl) {
-        btnEl.classList.add('bg-fire-gradient', 'text-white');
-        btnEl.classList.remove('text-ash');
-      }
-      const container = document.getElementById('menu-grid');
-      container.innerHTML = MENU_DATA[category].map(item => `
-        <div class="p-7 rounded-2xl bg-surface/80 backdrop-blur-xl border border-ember/30 hover:border-flameGold transition-all shadow-xl">
-          <span class="text-[10px] uppercase tracking-[0.2em] text-flameGold font-semibold block mb-2">${item.tag}</span>
-          <h4 class="font-serif text-xl text-white mb-2">${item.title}</h4>
-          <p class="text-ash text-sm font-normal leading-relaxed">${item.desc}</p>
-        </div>
-      `).join('');
-    }
-
     let scrollFlameBoost = 0;
 
     window.addEventListener('DOMContentLoaded', () => {
       lucide.createIcons();
       loadMediaAssets();
-      switchMenuTab('spit', document.querySelector('.menu-tab'));
 
       const bgFlameVideo = document.getElementById('bg-flame-video');
       const tempReadout = document.getElementById('flame-temp-readout');
@@ -1430,11 +1473,11 @@
       document.getElementById('guest-display').textContent = `${val} Guests`;
       const rec = document.getElementById('rig-recommendation');
       if (val < 45) {
-        rec.textContent = "Single Horizontal Rotisserie Spit + Custom Stainless Charcoal Bed + Private Pitmaster On-Site.";
+        rec.textContent = "Single Horizontal Rotisserie Spit + Custom Stainless Charcoal Bed + 1 Grill Chef On-Site.";
       } else if (val <= 110) {
-        rec.textContent = "Dual Horizontal Rotisserie Spits + Custom Stainless Charcoal Grill Bed + 2 Live-Fire Chefs On-Site.";
+        rec.textContent = "Dual Horizontal Rotisserie Spits + Custom Stainless Charcoal Grill Bed + 1 Grill Chef On-Site.";
       } else {
-        rec.textContent = "Full Multi-Spit Estate Rig (Whole Animal + Horizontal Gyro Spits) + Dedicated Carving & Mezze Brigade.";
+        rec.textContent = "Whole Animal + Gyro Spits. We confirm your setup and chef team in your quote.";
       }
     }
 
@@ -1461,7 +1504,7 @@
       notes.required = custom;
       notes.placeholder = custom
         ? 'Dishes you love, dietary needs, which meats, how many guests to feed, anything you want us to cook…'
-        : "Tell us about your event, timing and anything you'd like us to know.";
+        : "Which meats, sides or sweets would you like? Anything else we should know?";
       notes.classList.toggle('border-ember', custom);
     }
     function openModalCustom() {
@@ -1486,7 +1529,7 @@
         errEl.classList.remove('hidden');
         return;
       }
-      btn.textContent = "Transmitting Inquiry...";
+      btn.textContent = "Sending...";
       btn.disabled = true;
       try {
         const res = await fetch(FLAMBE_MEDIA.formspreeEndpoint, {
@@ -1502,7 +1545,7 @@
         errEl.classList.remove('hidden');
       } finally {
         btn.disabled = false;
-        btn.textContent = 'Submit Private Inquiry';
+        btn.textContent = 'Send My Request';
       }
     });
 
